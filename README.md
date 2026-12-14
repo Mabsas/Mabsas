@@ -34,10 +34,13 @@ I am a Computer Science & Engineering student currently exploring the fields of 
 ### 📌 Pinned Projects
 
 <p align="center">
-  <a href="https://github.com/Mabsas/TollinGO">
+  <a href="https://github.com/Mabsas/KhelaHobe">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mabsas&repo=TollinGO&theme=radical&hide_border=true" />
   </a>
-  <a href="https://github.com/Mabsas/Code_Forces">
+  <a href="https://github.com/Mabsas/UnchainedFury">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mabsas&repo=Code_Forces&theme=radical&hide_border=true" />
+  </a>
+    <a href="https://github.com/Mabsas/Sonar-Signal-Classification-System_ML_Projecty">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mabsas&repo=Code_Forces&theme=radical&hide_border=true" />
   </a>
 </p>
