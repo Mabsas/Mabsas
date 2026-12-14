@@ -100,16 +100,12 @@ An end-to-end machine learning application that classifies sonar signals as **Ro
 
 ## 📌 Project Repositories
 
+Explore the source code and project details:
+
 <p align="center">
-  <a href="https://github.com/Mabsas/KhelaHobe">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mabsas&repo=KhelaHobe&theme=radical&hide_border=true" alt="KhelaHobe repository card" />
-  </a>
-  <a href="https://github.com/Mabsas/UnchainedFury">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mabsas&repo=UnchainedFury&theme=radical&hide_border=true" alt="Unchained Fury repository card" />
-  </a>
-  <a href="https://github.com/Mabsas/Sonar-Signal-Classification-System_ML_Project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mabsas&repo=Sonar-Signal-Classification-System_ML_Project&theme=radical&hide_border=true" alt="Sonar classification repository card" />
-  </a>
+  <a href="https://github.com/Mabsas/KhelaHobe"><img src="https://img.shields.io/badge/KhelaHobe-Repository-181717?style=for-the-badge&logo=github" alt="KhelaHobe repository" /></a>
+  <a href="https://github.com/Mabsas/UnchainedFury"><img src="https://img.shields.io/badge/Unchained%20Fury-Repository-181717?style=for-the-badge&logo=github" alt="Unchained Fury repository" /></a>
+  <a href="https://github.com/Mabsas/Sonar-Signal-Classification-System_ML_Project"><img src="https://img.shields.io/badge/Sonar%20Classification-Repository-181717?style=for-the-badge&logo=github" alt="Sonar classification repository" /></a>
 </p>
 
 ---
